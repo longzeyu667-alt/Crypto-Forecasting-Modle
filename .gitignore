@@ -1,0 +1,18 @@
+# Assignment data and large local artifacts
+模型训练所用数据/
+*.pkl
+*.csv
+!final_submission/submission.csv
+!final_submission/model.pkl
+*.zip
+
+# Python and notebook caches
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.pyc
+
+# Local temporary folders
+tmp/
+tmp_*/
+.codex_tmp_sheet/
