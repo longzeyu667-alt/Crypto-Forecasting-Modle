@@ -31,8 +31,9 @@ The final training row is excluded because its following target is not observed 
 ## Note about data
 
 The raw training and test CSV files, large experiment outputs, and old candidate models are not
-included in this public-ready directory. This keeps the repository small and avoids publishing
-assignment data unnecessarily. Add them locally when reproducing the notebook.
+included in the original compact package. The repository now also includes the supplied
+`模型训练所用数据/` folder because the raw data was explicitly requested for this GitHub copy.
+The folder contains `train.csv`, `test.csv`, and `sample_submission.csv`.
 
 ## License
 

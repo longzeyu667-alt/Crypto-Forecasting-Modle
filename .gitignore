@@ -4,6 +4,8 @@
 *.csv
 !final_submission/submission.csv
 !final_submission/model.pkl
+!模型训练所用数据/
+!模型训练所用数据/*.csv
 *.zip
 
 # Python and notebook caches
